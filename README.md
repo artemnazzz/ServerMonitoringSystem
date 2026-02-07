@@ -49,7 +49,7 @@
 
 1. Clone repo:
 ```bash
-git clone --recurse-submodules git@github.com:arsnazarenko/dc-streaming-data-analysis.git
+git clone git@github.com:artemnazzz/ServerMonitoringSystem.git
 ```
 
 2. Run docker compose:
