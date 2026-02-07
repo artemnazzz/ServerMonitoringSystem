@@ -1,0 +1,8 @@
+[submodule "streaming_api"]
+	path = streaming_api
+	url = ../streaming_api.git
+	branch = main
+[submodule "dc_generator"]
+	path = dc_generator
+	url = ../dc_generator.git
+	branch = main
